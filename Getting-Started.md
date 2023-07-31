@@ -17,3 +17,17 @@ cd ../scratch-workbook-gui \
 ```shell
 yarn install
 ```
+
+### Troubleshooting
+
+**Errors due to Node and OpenSSL version**
+
+```
+Error: error:0308010C:digital envelope routines::unsupported
+```
+
+Set the environment variable `NODE_OPTIONS` to `--openssl-legacy-provider`
+
+```shell
+export NODE_OPTIONS=--openssl-legacy-provider
+```
