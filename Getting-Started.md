@@ -18,6 +18,8 @@ cd ../scratch-workbook-gui \
 yarn install
 ```
 
+Go to http://localhost:8601/ in your browser.
+
 ### Troubleshooting
 
 **Errors due to Node and OpenSSL version**
