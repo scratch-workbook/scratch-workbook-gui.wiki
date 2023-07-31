@@ -1,7 +1,5 @@
 ## Installation
 
-## Installation
-
 ```shell
 # Link
 cd ../scratch-workbook-vm && yarn install && yarn link
