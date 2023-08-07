@@ -15,7 +15,7 @@ cd ../scratch-workbook-gui \
 ## Running
 
 ```shell
-yarn install
+yarn start
 ```
 
 Go to http://localhost:8601/ in your browser.
